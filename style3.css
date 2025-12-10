@@ -1,0 +1,29 @@
+ body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h1{
+            text-align: center;
+        }
+        h2{
+            text-align: center;  
+        }
+        code, pre {
+            background-color: #f0f0f0;
+            padding: 5px;
+            border-radius: 3px;
+        }
+        abbr {
+            border-bottom: 1px dotted;
+        }
+        dfn {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        em {
+            color: #e74c3c;
+        }
+        strong {
+            color: #3498db;
+        }
